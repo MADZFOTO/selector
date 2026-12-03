@@ -1,5 +1,5 @@
-const CACHE = "selector-ipad-mx86nqn4";
-const FILES = ["./","./index-BsE68NuL.js","./index-MYR3WDxk.css","./manifest.webmanifest","./apple-touch-icon.png","./icon-192.png","./icon-512.png"];
+const CACHE = "selector-ipad-mx8791kr";
+const FILES = ["./","./index-CnY64SPX.js","./index-DAYWVjb3.css","./manifest.webmanifest","./apple-touch-icon.png","./icon-192.png","./icon-512.png"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
 });
